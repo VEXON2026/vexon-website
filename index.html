@@ -84,21 +84,37 @@ footer{padding:24px;text-align:center;background:#075a57;color:#e9f7f5;font-size
 .home-hotspot.contact{left:78%;width:13%}
 @media(max-width:700px){.inner-header{align-items:flex-start;flex-direction:column}.navlinks{justify-content:flex-start;gap:12px}.navlinks a{font-size:13px}.contact-grid,.steps{grid-template-columns:1fr}.price-list{padding:16px}.price-row{padding:12px 4px}}
 
+
+
+/* Christmas / year-end navigation bar above the homepage hero only */
+.holiday-nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px clamp(14px,3vw,38px);background:linear-gradient(100deg,#052f2d,#075b55 55%,#092f2e);border-bottom:2px solid #c8a65a;color:#fff}
+.holiday-brand{font-size:25px;font-weight:900;letter-spacing:1.5px;color:#fff;white-space:nowrap}
+.holiday-brand span{display:block;font-size:8px;letter-spacing:1.8px;margin-top:2px;color:#e8d8ae}
+.holiday-links{display:flex;align-items:center;gap:clamp(9px,1.6vw,22px)}
+.holiday-links a{font-size:13px;font-weight:700;color:#fff;white-space:nowrap}
+.holiday-links a:hover{color:#f3d58d}
+.holiday-links button{border:1px solid #d6bd7a;background:#ffffff12;color:#fff;border-radius:8px;font-size:19px;width:34px;height:32px;cursor:pointer}
+@media(max-width:700px){.holiday-nav{display:block;padding:10px 12px}.holiday-brand{font-size:21px}.holiday-links{margin-top:8px;gap:14px;overflow-x:auto;padding-bottom:3px}.holiday-links a{font-size:11px}.holiday-links button{flex:0 0 auto}}
+
 </style>
 </head>
 <body>
 <main class="site">
-  <section class="art" aria-label="VEXON homepage">
-    <img src="assets/VEXON_NewYear_Hero.png" alt="VEXON Research Peptides and Wellness Compounds with New Year Giveaway theme">
-    <a class="hero-nav-hotspot home" href="index.html" aria-label="หน้าแรก"></a>
-    <a class="hero-nav-hotspot products" href="products.html" aria-label="สินค้าทั้งหมด"></a>
-    <a class="hero-nav-hotspot promo" href="promotion.html" aria-label="โปรโมชั่น"></a>
-    <a class="hero-nav-hotspot order" href="how-to-order.html" aria-label="วิธีสั่งซื้อ"></a>
-    <a class="hero-nav-hotspot contact" href="contact.html" aria-label="ติดต่อเรา"></a>
-    <a class="hero-nav-hotspot search" href="#" data-open-search aria-label="ค้นหาสินค้า"></a>
-    <a class="hero-nav-hotspot menu" href="#" data-open-menu aria-label="เปิดเมนูเพิ่มเติม"></a>
-    <a class="hero-line-hotspot" href="https://line.me/R/ti/p/@118klpno" target="_blank" rel="noopener" aria-label="สั่งซื้อหรือสอบถามผ่าน LINE OA"></a>
-  </section>
+  <nav class="holiday-nav" aria-label="เมนูหลัก VEXON">
+  <a class="holiday-brand" href="index.html">VEXON<span>RESEARCH GRADE PEPTIDE</span></a>
+  <div class="holiday-links">
+    <a href="index.html">หน้าแรก</a>
+    <a href="products.html">สินค้าทั้งหมด</a>
+    <a href="promotion.html">โปรโมชั่น</a>
+    <a href="how-to-order.html">วิธีสั่งซื้อ</a>
+    <a href="contact.html">ติดต่อเรา</a>
+    <button type="button" data-open-search aria-label="ค้นหาสินค้า">⌕</button>
+    <button type="button" data-open-menu aria-label="เมนูเพิ่มเติม">☰</button>
+  </div>
+</nav>
+<section class="art" aria-label="VEXON Christmas and year-end promotion">
+  <img src="assets/VEXON_NewYear_Hero.png" alt="VEXON กล่องผลิตภัณฑ์และขวด Peptide โทนเขียวขาว ในบรรยากาศคริสต์มาสและโปรโมชั่นส่งท้ายปี">
+</section>
 <section class="category-strip" aria-label="เลือกหมวดหมู่สินค้า VEXON">
     <img src="assets/vexon-category-strip.jpg" alt="หมวดหมู่สินค้า VEXON: Peptide, Skin & Anti-Aging, Growth & Performance, Body Composition, Wellness & Recovery, Vitamin & Support">
     <a href="#peptide" aria-label="Peptide"></a>
